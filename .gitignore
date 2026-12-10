@@ -1,0 +1,11 @@
+# finnallen24 local ignores (da007a)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+.mypy_cache/
